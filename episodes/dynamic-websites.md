@@ -275,6 +275,9 @@ sleep(3)
 html_2015 = driver.page_source
 driver.quit()
 
+# Create BeautifulSoup object
+soup = BeatifulSoup(html_2015, 'html.parser')
+
 # Extract all of the 2015 film titles
 titles = []
 for elem in soup.find_all(class_="film-title"):
